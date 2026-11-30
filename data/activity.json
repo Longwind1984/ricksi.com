@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:30:53.617Z",
+ "generated_at": "2026-11-30T13:30:07.711Z",
  "days": {
   "2022-12-20": {
    "git": 0,
@@ -4048,7 +4048,7 @@
    "gh": 4
   },
   "2026-11-22": {
-   "git": 9,
+   "git": 10,
    "notes": 0,
    "ai": 0,
    "ai_split": {
@@ -4058,10 +4058,84 @@
    "gh": 7
   },
   "2026-11-23": {
-   "git": 0,
+   "git": 8,
    "notes": 0,
    "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
    "gh": 2
+  },
+  "2026-11-29": {
+   "git": 3,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-30": {
+   "git": 4,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-28": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-27": {
+   "git": 1,
+   "notes": 23,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-26": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-25": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-24": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
   }
  },
  "weeks": [
@@ -6208,10 +6282,10 @@
   [
    {
     "d": "2026-11-22",
-    "n": 16,
+    "n": 17,
     "l": 3,
     "b": {
-     "git": 9,
+     "git": 10,
      "notes": 0,
      "ai": 0,
      "ai_split": {
@@ -6223,51 +6297,125 @@
    },
    {
     "d": "2026-11-23",
-    "n": 2,
-    "l": 2,
+    "n": 10,
+    "l": 3,
     "b": {
-     "git": 0,
+     "git": 8,
      "notes": 0,
      "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
      "gh": 2
     }
    },
    {
     "d": "2026-11-24",
-    "n": 0,
-    "l": 0
+    "n": 1,
+    "l": 1,
+    "b": {
+     "git": 1,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-11-25",
-    "n": 0,
-    "l": 0
+    "n": 1,
+    "l": 1,
+    "b": {
+     "git": 1,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-11-26",
-    "n": 0,
-    "l": 0
+    "n": 1,
+    "l": 1,
+    "b": {
+     "git": 1,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-11-27",
-    "n": 0,
-    "l": 0
+    "n": 24,
+    "l": 3,
+    "b": {
+     "git": 1,
+     "notes": 23,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-11-28",
-    "n": 0,
-    "l": 0
+    "n": 1,
+    "l": 1,
+    "b": {
+     "git": 1,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    }
   ],
   [
    {
     "d": "2026-11-29",
-    "n": 0,
-    "l": 0
+    "n": 3,
+    "l": 2,
+    "b": {
+     "git": 3,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-11-30",
-    "n": 0,
-    "l": 0
+    "n": 4,
+    "l": 2,
+    "b": {
+     "git": 4,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-12-01",
@@ -6302,14 +6450,14 @@
   ]
  ],
  "coding": {
-  "commits": 1510,
-  "streak": 0,
+  "commits": 1531,
+  "streak": 189,
   "repos": 15
  },
  "sources": {
   "git": {
    "repos": 15,
-   "commits": 1510,
+   "commits": 1531,
    "repoList": [
     "20KnowledgeNetwork",
     "30FeedPersonal",
@@ -6329,25 +6477,25 @@
    ]
   },
   "notes": {
-   "total": 2605,
+   "total": 2628,
    "icloudPlaceholders": 0
   },
   "ai": {
-   "files": 132,
-   "daysCovered": 11,
+   "files": 154,
+   "daysCovered": 14,
    "claude": {
     "files": 25,
     "daysCovered": 2
    },
    "codex": {
-    "files": 107,
-    "daysCovered": 9
+    "files": 129,
+    "daysCovered": 12
    }
   },
   "gh": {
    "user": "Longwind1984",
    "daysWithContributions": 114,
-   "fetched_at": "2026-11-30T03:30:53.617Z"
+   "fetched_at": "2026-11-30T13:30:07.711Z"
   }
  }
 }
