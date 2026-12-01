@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:57:29.603Z",
+ "generated_at": "2026-12-01T13:30:16.562Z",
  "days": {
   "2022-12-20": {
    "git": 0,
@@ -4078,7 +4078,7 @@
    "gh": 0
   },
   "2026-11-30": {
-   "git": 4,
+   "git": 5,
    "notes": 0,
    "ai": 0,
    "ai_split": {
@@ -4129,6 +4129,16 @@
   },
   "2026-11-24": {
    "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-12-01": {
+   "git": 5,
    "notes": 0,
    "ai": 0,
    "ai_split": {
@@ -6404,10 +6414,10 @@
    },
    {
     "d": "2026-11-30",
-    "n": 5,
+    "n": 6,
     "l": 2,
     "b": {
-     "git": 4,
+     "git": 5,
      "notes": 0,
      "ai": 0,
      "ai_split": {
@@ -6419,8 +6429,18 @@
    },
    {
     "d": "2026-12-01",
-    "n": 0,
-    "l": 0
+    "n": 5,
+    "l": 2,
+    "b": {
+     "git": 5,
+     "notes": 0,
+     "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 0
+    }
    },
    {
     "d": "2026-12-02",
@@ -6449,14 +6469,14 @@
   ]
  ],
  "coding": {
-  "commits": 1531,
-  "streak": 189,
+  "commits": 1537,
+  "streak": 190,
   "repos": 15
  },
  "sources": {
   "git": {
    "repos": 15,
-   "commits": 1531,
+   "commits": 1537,
    "repoList": [
     "20KnowledgeNetwork",
     "30FeedPersonal",
@@ -6480,21 +6500,21 @@
    "icloudPlaceholders": 0
   },
   "ai": {
-   "files": 154,
-   "daysCovered": 14,
+   "files": 55,
+   "daysCovered": 10,
    "claude": {
     "files": 25,
     "daysCovered": 2
    },
    "codex": {
-    "files": 129,
-    "daysCovered": 12
+    "files": 30,
+    "daysCovered": 8
    }
   },
   "gh": {
    "user": "Longwind1984",
    "daysWithContributions": 115,
-   "fetched_at": "2026-12-01T10:57:29.603Z"
+   "fetched_at": "2026-12-01T13:30:16.561Z"
   }
  }
 }
