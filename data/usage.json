@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T13:30:21.311Z",
- "today": 49965684,
- "today_out": 158220,
- "today_cache_share": 96,
- "week": "167.2M",
- "cumulative": "42.4B",
+ "generated_at": "2026-12-02T13:30:12.178Z",
+ "today": 97037764,
+ "today_out": 256495,
+ "today_cache_share": 98,
+ "week": "264.2M",
+ "cumulative": "42.5B",
  "cumulative_code": "5.7B",
- "cumulative_codex": "35.9B",
+ "cumulative_codex": "36.0B",
  "cumulative_zcode": "145.7M",
  "cumulative_hermes": "251.0M",
  "cumulative_kimi_code": "299.5M",
@@ -36,10 +36,6 @@
  ],
  "days7": [
   {
-   "d": "周三",
-   "v": 0
-  },
-  {
    "d": "周四",
    "v": 0
   },
@@ -60,8 +56,12 @@
    "v": 110.17
   },
   {
-   "d": "今天",
+   "d": "周二",
    "v": 49.97
+  },
+  {
+   "d": "今天",
+   "v": 97.04
   }
  ],
  "series": {
@@ -1277,9 +1277,9 @@
   },
   "codex": {
    "label": "Codex",
-   "tokens": 35862299636,
-   "compact": "35.9B",
-   "days": 61,
+   "tokens": 35959337400,
+   "compact": "36.0B",
+   "days": 62,
    "series": {
     "2026-06-04": {
      "total": 37356,
@@ -1922,6 +1922,17 @@
       "gpt-6-astra": 34818884,
       "gpt-6.2-astra": 15146800
      }
+    },
+    "2026-12-02": {
+     "total": 97037764,
+     "in": 96781269,
+     "out": 256495,
+     "cr": 94962432,
+     "rz": 59750,
+     "models": {
+      "gpt-6.2-astra": 76344928,
+      "gpt-6-astra": 20692836
+     }
     }
    }
   },
@@ -2027,7 +2038,7 @@
    "label": "Hermes",
    "tokens": 250952696,
    "compact": "251.0M",
-   "days": 128,
+   "days": 129,
    "series": {
     "2026-07-10": {
      "total": 24839889,
@@ -3317,6 +3328,16 @@
      "models": {
       "glm-5-2-260617": 0
      }
+    },
+    "2026-12-02": {
+     "total": 0,
+     "in": 0,
+     "out": 0,
+     "cr": 0,
+     "rz": 0,
+     "models": {
+      "glm-5-2-260617": 0
+     }
     }
    }
   },
@@ -3618,7 +3639,7 @@
   "estimated_share": "5%",
   "harness_split": {
    "claude_code": "5.7B",
-   "codex": "35.9B",
+   "codex": "36.0B",
    "zcode": "145.7M",
    "hermes": "251.0M",
    "kimi_code": "299.5M",
