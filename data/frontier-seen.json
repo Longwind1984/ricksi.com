@@ -4123,5 +4123,25 @@
   "firstSeen": "2026-12-05",
   "attempts": 0,
   "status": "published"
+ },
+ "9ed20d42d186332f": {
+  "firstSeen": "2026-12-06",
+  "attempts": 0,
+  "status": "excluded"
+ },
+ "819f28e69b8a52d5": {
+  "firstSeen": "2026-12-06",
+  "attempts": 0,
+  "status": "excluded"
+ },
+ "34ef841fbb5f7fd2": {
+  "firstSeen": "2026-12-06",
+  "attempts": 0,
+  "status": "published"
+ },
+ "a388511cbc444454": {
+  "firstSeen": "2026-12-06",
+  "attempts": 0,
+  "status": "published"
  }
 }
