@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T14:06:47.727Z",
+ "generated_at": "2026-12-09T13:30:13.920Z",
  "today": 0,
  "today_out": 0,
  "today_cache_share": 0,
- "week": "215.9M",
- "cumulative": "42.6B",
+ "week": "99.3M",
+ "cumulative": "42.5B",
  "cumulative_code": "5.7B",
- "cumulative_codex": "36.1B",
+ "cumulative_codex": "36.0B",
  "cumulative_zcode": "145.7M",
  "cumulative_hermes": "251.0M",
  "cumulative_kimi_code": "299.5M",
@@ -36,10 +36,6 @@
  ],
  "days7": [
   {
-   "d": "周三",
-   "v": 116.61
-  },
-  {
    "d": "周四",
    "v": 44.04
   },
@@ -58,6 +54,10 @@
   {
    "d": "周一",
    "v": 6.48
+  },
+  {
+   "d": "周二",
+   "v": 0
   },
   {
    "d": "今天",
@@ -1277,8 +1277,8 @@
   },
   "codex": {
    "label": "Codex",
-   "tokens": 36078244285,
-   "compact": "36.1B",
+   "tokens": 35995555202,
+   "compact": "36.0B",
    "days": 66,
    "series": {
     "2026-06-04": {
@@ -1903,24 +1903,23 @@
      }
     },
     "2026-11-30": {
-     "total": 110166456,
-     "in": 109821678,
-     "out": 344778,
-     "cr": 107499904,
-     "rz": 88181,
+     "total": 54738114,
+     "in": 54586038,
+     "out": 152076,
+     "cr": 53383296,
+     "rz": 33743,
      "models": {
-      "gpt-6-astra": 110166456
+      "gpt-6-astra": 54738114
      }
     },
     "2026-12-01": {
-     "total": 49965684,
-     "in": 49807464,
-     "out": 158220,
-     "cr": 48124800,
-     "rz": 44369,
+     "total": 22704943,
+     "in": 22649771,
+     "out": 55172,
+     "cr": 21812992,
+     "rz": 16294,
      "models": {
-      "gpt-6-astra": 34818884,
-      "gpt-6.2-astra": 15146800
+      "gpt-6-astra": 22704943
      }
     },
     "2026-12-02": {
@@ -2080,7 +2079,7 @@
    "label": "Hermes",
    "tokens": 250952696,
    "compact": "251.0M",
-   "days": 135,
+   "days": 136,
    "series": {
     "2026-07-10": {
      "total": 24839889,
@@ -3440,6 +3439,16 @@
      "models": {
       "glm-5-2-260617": 0
      }
+    },
+    "2026-12-09": {
+     "total": 0,
+     "in": 0,
+     "out": 0,
+     "cr": 0,
+     "rz": 0,
+     "models": {
+      "glm-5-2-260617": 0
+     }
     }
    }
   },
@@ -3741,7 +3750,7 @@
   "estimated_share": "5%",
   "harness_split": {
    "claude_code": "5.7B",
-   "codex": "36.1B",
+   "codex": "36.0B",
    "zcode": "145.7M",
    "hermes": "251.0M",
    "kimi_code": "299.5M",
