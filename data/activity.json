@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:52:32.118Z",
+ "generated_at": "2026-12-12T13:30:09.130Z",
  "days": {
   "2022-12-20": {
    "git": 0,
@@ -4228,7 +4228,7 @@
    "gh": 8
   },
   "2026-12-10": {
-   "git": 1,
+   "git": 2,
    "notes": 0,
    "ai": 0,
    "ai_split": {
@@ -4238,16 +4238,24 @@
    "gh": 11
   },
   "2026-12-11": {
-   "git": 0,
+   "git": 1,
    "notes": 0,
    "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
    "gh": 3
   },
   "2026-12-12": {
-   "git": 0,
+   "git": 1,
    "notes": 0,
    "ai": 0,
-   "gh": 9
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 10
   }
  },
  "weeks": [
@@ -6561,10 +6569,10 @@
    },
    {
     "d": "2026-12-10",
-    "n": 12,
+    "n": 13,
     "l": 3,
     "b": {
-     "git": 1,
+     "git": 2,
      "notes": 0,
      "ai": 0,
      "ai_split": {
@@ -6576,37 +6584,45 @@
    },
    {
     "d": "2026-12-11",
-    "n": 3,
+    "n": 4,
     "l": 2,
     "b": {
-     "git": 0,
+     "git": 1,
      "notes": 0,
      "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
      "gh": 3
     }
    },
    {
     "d": "2026-12-12",
-    "n": 9,
+    "n": 11,
     "l": 3,
     "b": {
-     "git": 0,
+     "git": 1,
      "notes": 0,
      "ai": 0,
-     "gh": 9
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
+     "gh": 10
     }
    }
   ]
  ],
  "coding": {
-  "commits": 1589,
+  "commits": 1592,
   "streak": 201,
   "repos": 16
  },
  "sources": {
   "git": {
    "repos": 16,
-   "commits": 1589,
+   "commits": 1592,
    "repoList": [
     "20KnowledgeNetwork",
     "30FeedPersonal",
@@ -6631,21 +6647,21 @@
    "icloudPlaceholders": 0
   },
   "ai": {
-   "files": 78,
-   "daysCovered": 9,
+   "files": 63,
+   "daysCovered": 5,
    "claude": {
     "files": 25,
     "daysCovered": 2
    },
    "codex": {
-    "files": 53,
-    "daysCovered": 7
+    "files": 38,
+    "daysCovered": 3
    }
   },
   "gh": {
    "user": "Longwind1984",
    "daysWithContributions": 126,
-   "fetched_at": "2026-12-12T11:52:32.117Z"
+   "fetched_at": "2026-12-12T13:30:09.130Z"
   }
  }
 }

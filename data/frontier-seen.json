@@ -4173,5 +4173,50 @@
   "firstSeen": "2026-12-10",
   "attempts": 0,
   "status": "published"
+ },
+ "8582da8610c6bbb2": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "65d9fa73708de2a0": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "a23d0fd29f3078f1": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "dd771960aa9cfc89": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "b35b31c9f2de38b2": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "4ca305deafd761e5": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "8d7e6c01585350c6": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "excluded"
+ },
+ "2ec9060bd9533f2e": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
+ },
+ "309d0c9ecfc1484b": {
+  "firstSeen": "2026-12-12",
+  "attempts": 0,
+  "status": "published"
  }
 }
