@@ -3407,557 +3407,7 @@
    },
    "gh": 1
   },
-  "2026-11-15": {
-   "git": 26,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 41
-  },
-  "2026-11-14": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 1
-  },
-  "2026-11-13": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-12": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-11": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-10": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-09": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-08": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-07": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-06": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-05": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-04": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-03": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-02": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-01": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-31": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-30": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-29": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-28": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-27": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-26": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-25": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-24": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-23": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-22": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-21": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-20": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-19": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-18": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-17": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-16": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-15": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-14": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-13": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-12": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-11": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-10": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-09": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-08": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-07": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-06": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-05": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-04": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-03": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-02": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-10-01": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-30": {
-   "git": 1,
-   "notes": 4,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-29": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-28": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-27": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-26": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-25": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-24": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-23": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-22": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-09-21": {
+  "2026-09-19": {
    "git": 1,
    "notes": 0,
    "ai": 0,
@@ -3977,7 +3427,7 @@
    },
    "gh": 0
   },
-  "2026-09-19": {
+  "2026-09-21": {
    "git": 1,
    "notes": 0,
    "ai": 0,
@@ -3986,6 +3436,556 @@
     "codex": 0
    },
    "gh": 0
+  },
+  "2026-09-22": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-23": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-24": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-25": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-26": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-27": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-28": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-29": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-09-30": {
+   "git": 1,
+   "notes": 4,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-01": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-02": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-03": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-04": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-05": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-06": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-07": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-08": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-09": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-10": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-11": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-12": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-13": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-14": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-15": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-16": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-17": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-18": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-19": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-20": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-21": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-22": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-23": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-24": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-25": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-26": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-27": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-28": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-29": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-30": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-10-31": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-01": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-02": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-03": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-04": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-05": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-06": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-07": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-08": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-09": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-10": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-11": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-12": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-13": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-14": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 1
+  },
+  "2026-11-15": {
+   "git": 26,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 41
   },
   "2026-11-16": {
    "git": 7,
@@ -4067,47 +4067,7 @@
    },
    "gh": 5
   },
-  "2026-11-29": {
-   "git": 3,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-30": {
-   "git": 5,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 1
-  },
-  "2026-11-28": {
-   "git": 1,
-   "notes": 0,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-27": {
-   "git": 1,
-   "notes": 46,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
-  },
-  "2026-11-26": {
+  "2026-11-24": {
    "git": 1,
    "notes": 0,
    "ai": 0,
@@ -4127,7 +4087,7 @@
    },
    "gh": 0
   },
-  "2026-11-24": {
+  "2026-11-26": {
    "git": 1,
    "notes": 0,
    "ai": 0,
@@ -4136,6 +4096,46 @@
     "codex": 0
    },
    "gh": 0
+  },
+  "2026-11-27": {
+   "git": 1,
+   "notes": 46,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-28": {
+   "git": 1,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-29": {
+   "git": 3,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
+  "2026-11-30": {
+   "git": 5,
+   "notes": 0,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 1
   },
   "2026-12-01": {
    "git": 6,
@@ -4157,6 +4157,16 @@
    },
    "gh": 1
   },
+  "2026-12-03": {
+   "git": 6,
+   "notes": 1,
+   "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
+   "gh": 0
+  },
   "2026-12-04": {
    "git": 1,
    "notes": 0,
@@ -4176,16 +4186,6 @@
     "codex": 0
    },
    "gh": 9
-  },
-  "2026-12-03": {
-   "git": 6,
-   "notes": 1,
-   "ai": 0,
-   "ai_split": {
-    "claude": 0,
-    "codex": 0
-   },
-   "gh": 0
   },
   "2026-12-06": {
    "git": 17,
@@ -4248,7 +4248,7 @@
    "gh": 3
   },
   "2026-12-12": {
-   "git": 1,
+   "git": 2,
    "notes": 0,
    "ai": 0,
    "ai_split": {
@@ -4258,9 +4258,13 @@
    "gh": 20
   },
   "2026-12-13": {
-   "git": 0,
+   "git": 1,
    "notes": 0,
    "ai": 0,
+   "ai_split": {
+    "claude": 0,
+    "codex": 0
+   },
    "gh": 23
   },
   "2026-12-14": {
@@ -6504,10 +6508,10 @@
    },
    {
     "d": "2026-12-12",
-    "n": 21,
+    "n": 22,
     "l": 3,
     "b": {
-     "git": 1,
+     "git": 2,
      "notes": 0,
      "ai": 0,
      "ai_split": {
@@ -6521,12 +6525,16 @@
   [
    {
     "d": "2026-12-13",
-    "n": 23,
+    "n": 24,
     "l": 3,
     "b": {
-     "git": 0,
+     "git": 1,
      "notes": 0,
      "ai": 0,
+     "ai_split": {
+      "claude": 0,
+      "codex": 0
+     },
      "gh": 23
     }
    },
@@ -6574,14 +6582,14 @@
   ]
  ],
  "coding": {
-  "commits": 1592,
+  "commits": 1594,
   "streak": 203,
   "repos": 16
  },
  "sources": {
   "git": {
    "repos": 16,
-   "commits": 1592,
+   "commits": 1594,
    "repoList": [
     "20KnowledgeNetwork",
     "30FeedPersonal",
@@ -6606,15 +6614,15 @@
    "icloudPlaceholders": 0
   },
   "ai": {
-   "files": 63,
-   "daysCovered": 5,
+   "files": 71,
+   "daysCovered": 6,
    "claude": {
     "files": 25,
     "daysCovered": 2
    },
    "codex": {
-    "files": 38,
-    "daysCovered": 3
+    "files": 46,
+    "daysCovered": 4
    }
   },
   "gh": {

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T13:30:14.625Z",
- "today": 0,
- "today_out": 0,
- "today_cache_share": 0,
- "week": "10.7M",
+ "generated_at": "2026-12-13T13:30:13.890Z",
+ "today": 83807,
+ "today_out": 623,
+ "today_cache_share": 60,
+ "week": "6.6M",
  "cumulative": "42.5B",
  "cumulative_code": "5.7B",
  "cumulative_codex": "36.0B",
@@ -36,10 +36,6 @@
  ],
  "days7": [
   {
-   "d": "周日",
-   "v": 4.2
-  },
-  {
    "d": "周一",
    "v": 6.48
   },
@@ -60,8 +56,12 @@
    "v": 0
   },
   {
-   "d": "今天",
+   "d": "周六",
    "v": 0
+  },
+  {
+   "d": "今天",
+   "v": 0.08
   }
  ],
  "series": {
@@ -1277,9 +1277,9 @@
   },
   "codex": {
    "label": "Codex",
-   "tokens": 35957489344,
+   "tokens": 35957573151,
    "compact": "36.0B",
-   "days": 66,
+   "days": 67,
    "series": {
     "2026-06-04": {
      "total": 37356,
@@ -1972,6 +1972,16 @@
      "rz": 3535,
      "models": {
       "gpt-6.2-astra": 6475931
+     }
+    },
+    "2026-12-13": {
+     "total": 83807,
+     "in": 83184,
+     "out": 623,
+     "cr": 50560,
+     "rz": 0,
+     "models": {
+      "gpt-6-luna": 83807
      }
     }
    }
