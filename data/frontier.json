@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:35:07.631Z",
+ "generated_at": "2026-12-14T13:31:21.985Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -470,13 +470,13 @@
   }
  ],
  "stats": {
-  "totalEntries": 153,
-  "totalAllTime": 1039,
+  "totalEntries": 155,
+  "totalAllTime": 1041,
   "lastRun": {
-   "at": "2026-12-13T13:35:07.631Z",
-   "fetched": 14,
-   "processed": 7,
-   "added": 5,
+   "at": "2026-12-14T13:31:21.985Z",
+   "fetched": 8,
+   "processed": 2,
+   "added": 2,
    "llmFailed": 0,
    "rateLimited": false,
    "skippedSources": [
@@ -493,6 +493,68 @@
   }
  },
  "entries": [
+  {
+   "id": "dcc27e5ec751b187",
+   "date": "2026-12-14",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "shot-scraper 为 Agent 录制网页操作视频",
+   "titleOriginal": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "verdict": "将网页操作录制脚本设计为 Agent 易写的 YAML，补足可展示的工作轨迹。",
+   "summaryZh": "Simon Willison 介绍其 shot-scraper CLI 的 video 命令：该命令可按 YAML 描述的一系列网站操作执行，并在过程中录制视频。其格式面向 Agent 编写；Agent 可先读取 shot-scraper video --help 了解语法，再生成相应脚本。材料未提供实际效果、采用情况或与其他工具的对比。",
+   "tags": [
+    "Datasette",
+    "LLM Agent",
+    "开发工具",
+    "工具调用"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+   "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn",
+   "apparent": 2,
+   "absolute": 3,
+   "importance": 3,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "这是已公开的作者工具功能介绍，对 Agent 可执行工作过程的展示提供了实用增量，但缺少影响与效果证据。",
+   "insufficientContext": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "id": "ee9a46c1cdcaac1c",
+   "date": "2026-12-14",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "Simon Willison 实测 GPT-6.3 Astra 视频与3D创作",
+   "titleOriginal": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "verdict": "该实测显示模型可编排图像生成与多语言代码，完成复杂视频和3D项目。",
+   "summaryZh": "Simon Willison 在 GPT-6.3 Astra 上线约48小时后，分享了自己及社区的创作实验。他用 Ultra 模式生成一段30秒动画：模型先调用 image_gen 制作六张三联画参考图，再生成以 C++ 为主的动画工程，并结合 Python、JavaScript、Flite、FluidSynth 等组件完成配音、配乐和字幕。作者还让 Astra 改造一款 RTS 游戏，并在 Blender 中制作鹦鹉短片；前者增加了玩法和视觉效果，后者首帧羽毛效果出色，但面部与身体运动衔接仍有问题。作者同时汇集了社区中以 Three.js、Blender 等完成的多个3D作品，认为 Astra 在游戏项目中呈现出明显的偏好美术风格。",
+   "tags": [
+    "OpenAI",
+    "LLM",
+    "Codex",
+    "AI辅助编程",
+    "图像生成",
+    "开发工具"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+   "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\nI ran it using the ChatGPT iO",
+   "apparent": 4,
+   "absolute": 3,
+   "importance": 3,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "作者给出可检查的个人实验、工程构成及社区作品线索，显示有效能力增量，但材料尚不足以证明范式级突破。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-14"
+  },
   {
    "id": "945658d8b671c301",
    "date": "2026-12-13",
