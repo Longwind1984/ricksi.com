@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:34:58.425Z",
+ "generated_at": "2026-12-19T13:32:40.445Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -473,11 +473,11 @@
   "totalEntries": 191,
   "totalAllTime": 1089,
   "lastRun": {
-   "at": "2026-12-18T13:34:58.425Z",
-   "fetched": 19,
+   "at": "2026-12-19T13:32:40.446Z",
+   "fetched": 15,
    "processed": 10,
-   "added": 10,
-   "llmFailed": 0,
+   "added": 0,
+   "llmFailed": 10,
    "rateLimited": false,
    "skippedSources": [
     "x:karpathy@karpathy",
@@ -488,7 +488,8 @@
     "x:francois-chollet@fchollet",
     "x:lilian-weng@lilianweng",
     "x:sam-altman@sama",
-    "x:anthropic@AnthropicAI"
+    "x:anthropic@AnthropicAI",
+    "rss:deepmind"
    ]
   }
  },

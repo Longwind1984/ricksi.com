@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T13:30:12.398Z",
- "today": 5820276,
- "today_out": 43694,
- "today_cache_share": 93,
- "week": "6.1M",
+ "generated_at": "2026-12-19T13:30:11.980Z",
+ "today": 6466778,
+ "today_out": 41117,
+ "today_cache_share": 94,
+ "week": "12.6M",
  "cumulative": "42.5B",
  "cumulative_code": "5.7B",
  "cumulative_codex": "36.0B",
@@ -36,10 +36,6 @@
  ],
  "days7": [
   {
-   "d": "周六",
-   "v": 0
-  },
-  {
    "d": "周日",
    "v": 0.08
   },
@@ -60,8 +56,12 @@
    "v": 0
   },
   {
-   "d": "今天",
+   "d": "周五",
    "v": 5.82
+  },
+  {
+   "d": "今天",
+   "v": 6.47
   }
  ],
  "series": {
@@ -1277,9 +1277,9 @@
   },
   "codex": {
    "label": "Codex",
-   "tokens": 35963628371,
+   "tokens": 35970095149,
    "compact": "36.0B",
-   "days": 69,
+   "days": 70,
    "series": {
     "2026-06-04": {
      "total": 37356,
@@ -2002,6 +2002,16 @@
      "rz": 4894,
      "models": {
       "gpt-6.2-astra": 5820276
+     }
+    },
+    "2026-12-19": {
+     "total": 6466778,
+     "in": 6425661,
+     "out": 41117,
+     "cr": 6055865,
+     "rz": 3586,
+     "models": {
+      "gpt-6.2-astra": 6466778
      }
     }
    }
