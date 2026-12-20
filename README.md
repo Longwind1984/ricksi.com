@@ -52,8 +52,8 @@ npm run sync            # 一键：采集全部 → commit → push（--no-push 
 
 | 脚本 | 数据源 | 产物 |
 |---|---|---|
-| `collect-activity` | 本地 git 全历史 + Obsidian 笔记时间线 + Claude Code / Codex 会话日志 | `data/activity.json`（多维热力图） |
-| `collect-usage` | Claude Code 历史 + Codex rollout 实测 + 其他 harness + Trae 覆盖状态 + 截至迁移日冻结的网页粗估（口径 v6） | `data/usage.json` |
+| `collect-activity` | 本地 git 全历史 + Obsidian 笔记时间线 + 全 harness AI 会话（优先复用 Token Monitor 聚合缓存） | `data/activity.json`（多维热力图） |
+| `collect-usage` | Air 全 Agent（复用 Token Monitor + 游标降级）+ Claude Code 历史底仓 + 多端节点（Win11/MBP）+ 百炼 API/账本 + Trae 覆盖监测 + 网页冻结粗估（口径 v7） | `data/usage.json` |
 | `sync-vault` | Obsidian `04AI/` 真实结构与双链（04T 专题库下钻 F1~F6 切面；内置发布消毒管线） | `data/graph.json` + `content/kb/` + 隐私清单 |
 | `fetch-github` | GitHub GraphQL（Actions 每日 cron，需 token） | 合并进 activity 的 gh 维度 |
 | `collect-weread` | 微信读书官方 Agent API（书架/笔记/统计/划线 + AI 共创书白名单） | `data/reading.json` + 封面 |
@@ -219,7 +219,7 @@ EdgeOne 采用 **Astro 纯静态输出**（无 adapter，产物为 `dist/`）；
 - 阅读页 reader chrome：kb/blog 详情页收起完整导航（R monogram + 分享/搜索），滚读自动隐藏；
   分享按钮弹出**竖版玻璃明信片**（360×640 @2x，设计系统 ShareCard：照片 + 钴蓝玻璃面板 +
   来源徽章 + QR，构建期 satori 生成 `/share/kb|blog/*.jpg`；横版 OG 卡保留给社交 meta）
-- 工作台口径 v5：今日全口径+输出注脚，Claude Code 历史 / Codex 实测 / 其他 harness / 网页冻结粗估分列
+- 工作台口径 v7：今日全口径+输出注脚，Antigravity / Codex / Claude Code / 多端节点 / 百炼 API / 其他 harness / 网页冻结粗估分列
 - `/frontier` **前沿追踪**：二维时间轴（纵轴领域含人物、横轴可切窗 7/30/90 天、节点按星图评级编码）
   + 每日动态流（中文摘要、一句话判断、星图多维评级）；四维筛选 + URL 深链 + 订阅源（/frontier.xml）。
   主页只保留装置入口，完整浏览与筛选都在独立页面完成

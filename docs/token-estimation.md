@@ -1,11 +1,13 @@
-# Token 累计用量：估算口径 v5
+# Token 累计用量：估算口径 v7
 
-> 写给三个月后没有上下文的 Rick。站点工作台「累计 tokens」数字的全部来源、公式与可调参数都在这里。
-> 实现：`scripts/collect-usage.mjs`（参数集中在文件顶部 `EST` 块）+ `scripts/lib/codex-logs.mjs`（Codex）+ `scripts/lib/agent-usage.mjs`（ZCode/Hermes/Kimi Code/OpenClaw）。
+> 写给三个月后没有上下文的 Rick。站点工作台「累计 tokens」数字的全部来源、公式、多端去重与本地负载策略都在这里。
+> 实现：`scripts/collect-usage.mjs` + `scripts/lib/token-monitor.mjs`（主通道）+ `scripts/lib/bailian-usage.mjs`（百炼/API 账本）+ `scripts/lib/fleet-usage.mjs`（多端增量）+ `scripts/lib/codex-logs.mjs` / `scripts/lib/antigravity-logs.mjs` / `scripts/lib/agent-usage.mjs`（降级直扫）。
 
 ## 一句话版本
 
-**累计 = 全 harness 合计**：A 段 Claude Code 实测 + B 段 Claude Code 起用期估算 + C 段 claude.ai 网页端冻结粗估 **+ D 段 Codex / ZCode / Hermes / Kimi Code / OpenClaw 分源实测**。各段分列、估算与粗估在页面上明确标注，真实日数据一旦入库永不回退。
+**累计 = 全设备全 harness 合计**：Air 本机（Antigravity / Codex / Claude Code / Kimi / Hermes / ZCode / OpenClaw / 其他 Agent）+ **多端节点（Win11 / Win11-WSL / MBP）** + **阿里云百炼 API 与本地追加账本** + claude.ai 网页端冻结粗估。真实日数据一旦入库永不回退；Air 端优先复用已运行的 `Token Monitor.app` 日级聚合缓存（288 KB，`<1ms` 读取），避免每晚重复全盘扫描数十 GB 原始日志。
+
+> v6→v7（2026-12-20）：① 接入主力工具 **Antigravity**（~10.3B）、**阿里云百炼 API**（80Life 标注库 + `~/.local/share/llm-usage/api-ledger.jsonl`）与 **Win11 / MBP 多端节点**；② 修复 Codex 7–8 月 fork 同毫秒拷贝父 `turn_context` 造成的 20x 虚高（v6 Codex 36.1B → v7 重算校准至 10.8B，v6 旧累计 42.7B 留档于 `method.v6_archive`），并补齐 `.jsonl.zst` 解压与新版 `item_completed` 热力图消息解析；③ Air 端主通道改为直读本机 `Token Monitor` 缓存（过期 >36h 自动降级游标直扫），单次本地采集降至 `<0.1s`；④ 14 日趋势图改为按 `usage.today_key`（北京时间）锚定，根治 UTC 构建机白天重建时「今天」掉 0。
 
 迁移校准快照（2026-07-21，口径 v5 首跑）：累计约 14B，其中 Codex rollout 实测约 152M；该值会随当天正在进行的 Codex 任务继续增长，以 `data/usage.json` 为准。
 
@@ -90,11 +92,33 @@ v1 累计 2.0B（留档于 `usage.json → method.v1_cumulative`），错误有�
 
 v1 和 v2 的累计值碰巧接近（都是 ~2.0B），属于两个方向的错误互相抵消——这正是要写方法档案的原因：数字相同，可辩护性完全不同。
 
+## E 段 · v7 架构：Token Monitor 复用、百炼 API 与多端增量
+
+### 1. 主通道复用 + 降级护栏（零重复全盘扫描）
+
+- **主通道**：读取 `~/Library/Application Support/Token Monitor/daily-history-calendars.json`（仅 ~290 KB，解析 <1 ms），一次性覆盖 Air 本机的 Antigravity、Codex（含 `.jsonl.zst` 与 fork 去重）、Kimi（含 Kimi Desktop）、Hermes、ZCode、WorkBuddy 等客户端，同时提供每日 `messages` 计数喂给热力图。
+- **去重与底仓**：
+  - `claude_code`：Token Monitor 安装于 2026-11-17，5–8 月本地日志已清理；因此以 `usage.json` 既有 `series`（5.5B）作底仓单调合并（只增不覆盖历史大值）。
+  - `hermes`：过滤 `claude-*` 模型（旧代理期已进 Claude Code，避免重复）。
+- **降级护栏**：若缓存缺失或 `mtime` 超过 36 小时，自动降级为游标直扫（`codex-logs.mjs` 支持 `.jsonl.zst` 与 fork 2s 拷贝突发窗口去重 + `antigravity-logs.mjs` 一层直拼 `transcript.jsonl`，均按近 72h `mtime` 过滤控负载）。
+
+### 2. 多端节点（Win11 / Win11-WSL / MBP）
+
+- 优先读取本机 `Token Monitor` 的 `hub-devices.sqlite` 中除 Air 外的远端设备记录（设备接入 Hub 后零 SSH）。
+- 未接入 Hub 的节点通过 `~/.local/bin/fleet` 非阻塞探测：单节点硬超时 8–10s，仅在 Win11 在线且未触发 Gaming Guard 时拉取，且仅在 `vmmemWSL` 运行时才探测 `win11-wsl`；远端均采用 `(path, mtime, size)` 游标缓存，二次同步只读变更文件、回传 `<5 KB` JSON。节点离线时静默跳过并沿用 `usage.json` 历史存档。
+- 对外 `usage.json` 严禁写入 IP、主机名、用户名或本机路径；仅以 `remote_win11` / `remote_mbp` / `remote_hub` 分列。
+
+### 3. 阿里云百炼（DashScope）与本地 API 追加账本
+
+- 百炼 `sk-...` API Key 无汇总用量查询接口，因此汇总两类本地确定性来源：
+  1. `80Life` MediaBrain SQLite（`annotations` 表，只取 `source='qwen'`，排除经本机 `agy` CLI 补标的 `source='gemini'` 防与 Antigravity 重复；OpenAI/DashScope 风格的 `prompt_tokens` 已包含 `cached_tokens`，全口径 `total = prompt_tokens + completion_tokens`）。
+  2. 统一本地追加账本 `~/.local/share/llm-usage/api-ledger.jsonl`：每行一条 JSON（如 `{"id":"...","ts":"2026-12-20T14:00:00Z","provider":"bailian","model":"qwen4-35b-a3b","prompt_tokens":4000,"cached_tokens":2800,"completion_tokens":300}`），供后续百炼 / DeepSeek / 方舟 / Win11 本地 Qwen 批处理脚本统一记账。
+
 ## 页面展示约定
 
-- 「累计」展示合成值，旁注 Claude Code、Codex、其他 harness 与网页冻结粗估分列。
+- 「累计」展示合成值，旁注 Antigravity、Codex、Claude Code、多端节点、百炼 API 等分列。
 - 估算/粗估永远带标注；数据缺失回退样例值时渲染「样例数据」徽章。
-- 口径升级时旧值不删除：`method.v1_cumulative` 永久保留，页面标当前口径 v6。
+- 口径升级时旧值不删除：`method.v1_cumulative` 与 `method.v6_archive` 永久保留，页面标当前口径 v7。
 
 ## 面试官追问的标准答案（自用备忘）
 

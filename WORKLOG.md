@@ -2058,3 +2058,37 @@ Evidence 配置和危机演练；同时进入首页、博客列表、搜索数�
   `test/li-auto-safety-alignment.test.mjs`。
 - 修改：`src/content.config.ts`、`src/pages/blog/[...slug].astro`、`src/pages/share/blog/[...slug].jpg.ts`、
   `README.md`、`WORKLOG.md`。
+
+## 2026-12-20 · 工作台数据看板口径 v7：接入 Antigravity / 百炼 / 多端节点、复用 Token Monitor 与 Codex 历史去重校准
+
+### 做了什么
+
+修复 ricksi.com 工作台 Token 用量“总量虚高、近期漏计”与热力图 AI 会话归零问题，并把 Air 端日级采集优化为毫秒级低负载运行：
+- 接入 **Antigravity**（10.3B）、**Win11 / MBP 多端节点**（1.6B：Win11 217.4M + MBP 1.3B）与 **阿里云百炼 API**（80Life `mediabrain.sqlite` 仅取 `source='qwen'` 83.3M + 统一本地追加账本 `~/.local/share/llm-usage/api-ledger.jsonl`）。
+- 一次性重算并清洗 v6 阶段 Codex 7–8 月 fork 同毫秒拷贝父 `turn_context` 造成的重复计数（Codex `36.1B → 10.8B`，v6 旧数留档于 `method.v6_archive`），并修复直扫器的 `.jsonl.zst` 解压、fork 2s 突发窗口去重与新版 `item_completed` 消息计数。
+- Air 本机优先复用常驻 `Token Monitor.app` 的 288 KB 聚合缓存（`<1ms` 读取，过期 >36h 自动降级游标直扫），同时复用其每日 `messages` 复活热力图 AI 维度、补齐活跃工程 git 仓清单，并修复 14 日趋势图在 UTC 构建机上按北京时间锚定「今天」。
+- 顺带将本机 `Token Monitor.app` 的后台刷新间隔由 `15s` 调至 `120s`（原配置已归档至 `~/_archive_20261220/`），削减后台常驻 CPU 消耗。
+
+### 关键决策与被否决的备选
+
+- **复用 `Token Monitor` 日级缓存 + 降级直扫护栏**，而非每晚全盘解压 1,550 个 `.jsonl.zst`（3.2 GB）并遍历 32 GB `brain/`：本地 Token 采集耗时降至 `0.088s`（`0.06s` CPU），热力图采集 `0.516s`；Claude Code 5–8 月底仓仍从 `usage.json` 单调保留，避免 11/17 后才安装的 App 覆盖早期真实日志。
+- **多端采集走 Hub 优先 + `fleet` 增量探针双轨**：若节点已接入本机 `Token Monitor` Hub（`hub-devices.sqlite`）则零 SSH 合并；否则在未触发 Gaming Guard 时用 8–10s 有界超时跑远端 `(path, mtime, size)` 游标聚合，且仅在 Win11 的 `vmmemWSL` 运行时才探测 `win11-wsl`，离线静默沿用存档；对外产物严格剥离 IP、主机名与用户名。
+- **百炼统计采用“结构化库直读 + 统一追加账本”**，否决在首页同步里引入阿里云 RAM 子账号 BSS 账单 API（避免额外密钥与 T+1 账单延迟）；80Life 标注表显式按 OpenAI/DashScope 语义算 `prompt_tokens + completion_tokens`（不重复加 `cached_tokens`）且排除已进 Antigravity 的 `source='gemini'`。
+- **独立分支隔离开发**：基于生产 `main` 新切 `feat/usage-v7-calibration`（独立 worktree），不触碰未发布的 `feat/liquid-night-bg` 与生产同步树 `rick-homepage-sync`。
+
+### 当前状态：现在能跑什么、怎么跑
+
+- 分支：`feat/usage-v7-calibration`（worktree `/Users/rick/Claude_Code/Rick's Personal/rick-homepage/.worktrees/usage-v7-calibration`），已本地提交，尚未合并/推送到生产 `main`。
+- 校准后实测数：累计 **`29.1B`**（Antigravity `10.3B` + Codex `10.8B` + Claude Code `5.5B` + 多端 `1.6B` + 百炼 `83.3M` + Kimi `471.0M` + Hermes `250.6M` + ZCode `145.7M` + 网页粗估 `117.6M`），今日 `738.4M`（输出 `5.7M` · 缓存读 `94%`），本周 `4.2B`；模型分布 `Codex 38% / Gemini 35% / Opus 16% / Fable 6% / Kimi 2% / GLM 1% / Sonnet 1%`。
+- 校验全部通过：`node --test test/*.test.mjs`（42/42）、`npm run verify:privacy`（全部不变量通过）、`VERCEL=1 npm run build`（22.3s，首页产物回读命中全部 v7 指标与模型分布）、`data/*.json` 隐私正则扫描 0 命中。
+
+### 未尽事项与已知问题
+
+- 待 Rick 确认后合并 `feat/usage-v7-calibration` 至生产 `main` 并推送上线（同时清理本临时 worktree）。
+- 后续百炼 / DeepSeek / Win11 本地 Qwen 批处理脚本若需计入看板，按 `docs/token-estimation.md` 格式追加写入 `~/.local/share/llm-usage/api-ledger.jsonl` 即可自动纳统。
+- 既有 `collect-weread.mjs` Cookie 过期（7/24 起沿用旧书单）与 `collect-frontier.mjs` 耗时（~5 分钟）不在本次范围内，保持原样。
+
+### 文件级变更清单
+
+- 新增：`scripts/lib/token-monitor.mjs`、`scripts/lib/antigravity-logs.mjs`、`scripts/lib/bailian-usage.mjs`、`scripts/lib/fleet-usage.mjs`、`src/lib/usage-chart.mjs`、`test/usage-v7.test.mjs`。
+- 修改：`scripts/config.mjs`、`scripts/lib/codex-logs.mjs`、`scripts/lib/claude-logs.mjs`、`scripts/lib/activity-policy.mjs`、`scripts/collect-usage.mjs`、`scripts/collect-activity.mjs`、`src/pages/index.astro`、`src/components/WorkbenchBoard.astro`、`src/styles/glass.css`、`docs/token-estimation.md`、`README.md`、`WORKLOG.md`、`data/usage.json`、`data/activity.json`。

@@ -16,8 +16,17 @@ export const CONFIG = {
   repoRoots: [
     path.join(HOME, 'Claude_Code'),
     path.join(HOME, 'code'),
-    HOME, // 仅一层：~/prac03-MuseumCollect、~/museum-guide 这类散仓
+    path.join(HOME, 'ZCodeProject'),
+    path.join(HOME, 'Codex'),
+    HOME, // 仅一层：~/prac03_MuseumCollect、~/trailmap3d、~/overlive150 这类散仓
   ],
+  /* 显式纳入 ~/Documents 下公开/工程类活跃仓库（避免整扫 ~/Documents 误曝私人或工作目录名） */
+  extraRepos: [
+    path.join(HOME, 'Documents', '50PersonalProjects'),
+    path.join(HOME, 'Documents', '80Life'),
+    path.join(HOME, 'Documents', '55-Social-Media'),
+  ],
+  repoExclude: ['Interview Review', '82ParentsHealth', '30_Work'],
   repoScanDepth: { [HOME]: 1 },
   defaultScanDepth: 2,
 
@@ -118,8 +127,34 @@ export const CONFIG = {
   /* Claude Code 本地会话日志 */
   claudeProjects: path.join(HOME, '.claude', 'projects'),
 
-  /* Codex 本地 rollout 日志（event_msg/token_count 为文件内累计值，采集器按增量计数） */
+  /* Codex 本地 rollout 日志（event_msg/token_count 为文件内累计值，采集器按增量计数，支持 .jsonl.zst） */
   codexSessions: path.join(HOME, '.codex', 'sessions'),
+
+  /* Antigravity 本地脑区会话日志（仅用于 Token Monitor 不可用时的降级直扫） */
+  antigravityBrain: path.join(HOME, '.gemini', 'antigravity', 'brain'),
+
+  /* 本机 Token Monitor.app 聚合缓存（口径 v7 主读源：288KB JSON，<1ms 读取，零重复全盘扫描） */
+  tokenMonitor: {
+    calendar: path.join(HOME, 'Library', 'Application Support', 'Token Monitor', 'daily-history-calendars.json'),
+    hubDb: path.join(HOME, 'Library', 'Application Support', 'Token Monitor', 'hub-devices.sqlite'),
+    settings: path.join(HOME, 'Library', 'Application Support', 'Token Monitor', 'settings.json'),
+    calendarName: 'Asia/Shanghai',
+    maxAgeHours: 36,
+  },
+
+  /* 阿里云百炼（DashScope）与其他脚本直调 API 本地用量源（80Life SQLite + 统一本地追加账本） */
+  bailianUsage: {
+    mediabrainDb: path.join(HOME, 'Documents', '80Life', 'media_tagger', 'out', 'stage2', 'mediabrain.sqlite'),
+    apiLedger: path.join(HOME, '.local', 'share', 'llm-usage', 'api-ledger.jsonl'),
+  },
+
+  /* Home Fleet 多端非阻塞增量探针（Win11 / Win11-WSL / MBP；离线、打游戏或已进 TM Hub 时自动跳过） */
+  fleetUsage: {
+    fleetBin: path.join(HOME, '.local', 'bin', 'fleet'),
+    timeoutSec: 8,
+    probeWsl: true,
+    probeMbp: true,
+  },
 
   /* 其他 Agent harness 的本地用量库（口径 v3：Token 用量按 harness 分源汇总）。
      缺库（如 CI、未装该工具）自动跳过——已提交的 usage.json 里的历史分源数据照用。
