@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19T13:30:11.980Z",
- "today": 6466778,
- "today_out": 41117,
- "today_cache_share": 94,
- "week": "12.6M",
- "cumulative": "42.5B",
+ "generated_at": "2026-12-20T13:30:14.499Z",
+ "today": 158841567,
+ "today_out": 379465,
+ "today_cache_share": 99,
+ "week": "171.4M",
+ "cumulative": "42.7B",
  "cumulative_code": "5.7B",
- "cumulative_codex": "36.0B",
+ "cumulative_codex": "36.1B",
  "cumulative_zcode": "145.7M",
  "cumulative_hermes": "251.0M",
  "cumulative_kimi_code": "299.5M",
@@ -15,7 +15,7 @@
  "models": [
   [
    "Codex",
-   85
+   86
   ],
   [
    "Opus",
@@ -35,10 +35,6 @@
   ]
  ],
  "days7": [
-  {
-   "d": "周日",
-   "v": 0.08
-  },
   {
    "d": "周一",
    "v": 0.23
@@ -60,8 +56,12 @@
    "v": 5.82
   },
   {
-   "d": "今天",
+   "d": "周六",
    "v": 6.47
+  },
+  {
+   "d": "今天",
+   "v": 158.84
   }
  ],
  "series": {
@@ -1277,9 +1277,9 @@
   },
   "codex": {
    "label": "Codex",
-   "tokens": 35970095149,
-   "compact": "36.0B",
-   "days": 70,
+   "tokens": 36128936716,
+   "compact": "36.1B",
+   "days": 71,
    "series": {
     "2026-06-04": {
      "total": 37356,
@@ -2012,6 +2012,16 @@
      "rz": 3586,
      "models": {
       "gpt-6.2-astra": 6466778
+     }
+    },
+    "2026-12-20": {
+     "total": 158841567,
+     "in": 158462102,
+     "out": 379465,
+     "cr": 156565012,
+     "rz": 56038,
+     "models": {
+      "gpt-6.3-astra": 158841567
      }
     }
    }
@@ -3789,7 +3799,7 @@
   "estimated_share": "5%",
   "harness_split": {
    "claude_code": "5.7B",
-   "codex": "36.0B",
+   "codex": "36.1B",
    "zcode": "145.7M",
    "hermes": "251.0M",
    "kimi_code": "299.5M",
