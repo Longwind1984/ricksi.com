@@ -41,9 +41,10 @@ export const INSTRUMENTS: Instrument[] = [
   {
     id: 'history-knowledge-desk',
     no: '03',
-    title: '历史全景知识台',
-    nameEn: 'HISTORY KNOWLEDGE DESK',
+    title: '历史全景知识台 · 编年史图',
+    nameEn: 'ATLAS OF YEARS · HISTORY DESK',
     description: '把历史放回时间、空间与人物关系里，沿着线索浏览而不是翻目录。',
+    detail: 'Free web preview · Pocket Museum Edition ($6.99 Early Bird / $9.99 one-time) → see Atlas of Years pricing below.',
     tags: ['时间轴', '地图', '关系网络'],
     href: 'https://history.ricksi.com/',
     visual: 'history',

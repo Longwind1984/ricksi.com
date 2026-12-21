@@ -879,6 +879,8 @@ a.rd-book, a.rd-aibook { display: block; -webkit-tap-highlight-color: transparen
 .foot-title { font-family: var(--head); font-size: 30px; font-weight: 700; letter-spacing: -0.02em; color: #FFFFFF; margin-bottom: 16px; }
 .foot-links { font-size: 13.5px; color: var(--sub); }
 .foot-links a:hover { color: #FFFFFF; }
+.foot-legal { margin-top: 12px; font-size: 12px; color: rgba(224,234,252,0.58); }
+.foot-legal a:hover { color: #FFFFFF; }
 /* 页脚「分享名片」按钮：融入链接排，群青描边 glyph + 文字，hover 提亮 */
 .foot-share {
   font: inherit; font-size: 13.5px; color: var(--sub);

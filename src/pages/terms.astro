@@ -1,0 +1,111 @@
+---
+import Glass from '../layouts/Glass.astro';
+---
+
+<Glass
+  title="Terms of Service · 服务条款 | 司豪杰 Rick Si"
+  description="Terms of Service, licensing, digital delivery, and 14-day refund policy for Atlas of Years (编年史图) and digital software products offered at ricksi.com."
+  space
+>
+  <main class="legal-main">
+    <div class="container legal-wrap">
+      <a class="mono legal-crumb" href="/">← 回到首页 / Back to Home</a>
+      <div class="mono legal-kicker">LEGAL · LAST UPDATED 2026-12-21</div>
+      <h1 class="legal-h1">Terms of Service · 服务条款</h1>
+      <p class="legal-lead">
+        These Terms of Service govern your access to websites operated by <strong>司豪杰 Rick Si (编年史图)</strong> at <code>ricksi.com</code> and <code>history.ricksi.com</code>, as well as purchases of commercial digital software products such as <strong>Atlas of Years — Pocket Museum Edition</strong>.
+      </p>
+
+      <section class="legal-sec">
+        <h2>1. Seller &amp; Product Scope · 销售主体与产品范围</h2>
+        <p>
+          Digital products published on <a href="/projects/atlas-of-years/">ricksi.com/projects/atlas-of-years/</a> are developed and operated by independent developer <strong>司豪杰 (Rick Si)</strong> under the store name <strong>编年史图</strong>.
+        </p>
+        <p>
+          <strong>Commercial Product:</strong> <em>Atlas of Years — Pocket Museum Edition</em> (one-time purchase, published at <strong>$6.99 USD</strong> Founding Early Bird / <strong>$9.99 USD</strong> standard price) grants a personal, non-transferable license for the offline iOS edition unlock/redemption code, 35 3D historical sandboxes, 16 public-domain archival map overlays, and 4K watermark-free poster &amp; clean presentation export.
+        </p>
+        <p>
+          <strong>Open-Source Projects:</strong> Separately showcased portfolio tools such as <em>Galaxy View</em> (MIT-licensed Obsidian plugin) are free open-source software and do not require payment to install or use.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>2. Merchant of Record, Pricing &amp; Taxes · 支付结算与税费</h2>
+        <p>
+          All paid orders are processed by <strong>Creem</strong> acting as our Merchant of Record. Creem handles payment processing, invoicing, currency conversion, and applicable VAT/GST/sales taxes. Prices are clearly displayed prior to checkout, and one-time purchases never auto-renew into recurring subscriptions.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>3. Digital Delivery · 数字交付方式</h2>
+        <p>
+          After successful payment, Creem sends an order confirmation receipt to your email address. License details, Founding Pass confirmation, and App Store redemption codes (upon iOS release) are delivered electronically to the email address provided at checkout. If you do not receive delivery within 24 hours, contact <a href="mailto:rick.si@outlook.com">rick.si@outlook.com</a>.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>4. 14-Day Refund Policy · 14 天无条件退款政策</h2>
+        <p>
+          We provide a <strong>14-day no-questions-asked full refund</strong> from the date of purchase (and at any time prior to iOS redemption code issuance for Founding Pass pre-orders). To request a refund, email <a href="mailto:rick.si@outlook.com">rick.si@outlook.com</a> with your Creem order number or purchase email. Approved refunds are returned to your original payment method through Creem.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>5. License &amp; Acceptable Use · 授权许可与使用规范</h2>
+        <p>
+          Purchasing a license grants you a non-exclusive, personal, non-transferable right to use the software and export posters/visuals for personal study, classroom teaching, and social/editorial content (with attribution appreciated). You may not resell, redistribute, repackage, or scrape the compiled application bundles or datasets as a competing commercial database.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>6. Historical Content Disclaimer &amp; Liability · 史料口径与责任限制</h2>
+        <p>
+          <em>Atlas of Years</em> is a curated educational and historical reference product. Historical borders, dates, and biographies represent schematic historical scholarship and do not constitute modern legal boundaries or official surveying data. To the maximum extent permitted by applicable law, the software is provided "as is" and our aggregate liability for any claim shall not exceed the amount you paid for the product.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>7. Contact · 联系方式</h2>
+        <p>
+          For product support, licensing inquiries, or refund requests, contact:<br />
+          <strong>司豪杰 Rick Si (编年史图)</strong> · Email: <a href="mailto:rick.si@outlook.com">rick.si@outlook.com</a> · Website: <a href="https://ricksi.com/">https://ricksi.com</a>
+        </p>
+      </section>
+
+      <div class="mono legal-nav">
+        <a href="/privacy/">Privacy Policy · 隐私政策 →</a>
+        <span> · </span>
+        <a href="/projects/atlas-of-years/">Atlas of Years · Pricing</a>
+      </div>
+    </div>
+  </main>
+</Glass>
+
+<style is:global>
+  body.gv-space::before {
+    background:
+      radial-gradient(120% 90% at 50% 8%, rgba(40, 30, 96, 0.30), transparent 55%),
+      radial-gradient(90% 70% at 78% 36%, rgba(20, 64, 140, 0.22), transparent 60%),
+      #000308 !important;
+  }
+  body.gv-space::after {
+    background: linear-gradient(180deg, rgba(0,3,12,0) 0%, rgba(2,6,18,0.30) 55%, rgba(0,2,10,0.55) 100%) !important;
+  }
+</style>
+
+<style>
+  .legal-main { padding: 112px 0 56px; }
+  .legal-wrap { max-width: 780px; }
+  .legal-crumb { display: inline-block; font-size: 12px; color: rgba(224,234,252,.64); margin-bottom: 20px; }
+  .legal-crumb:hover { color: #fff; }
+  .legal-kicker { font-size: 11px; letter-spacing: .14em; color: var(--gold-dim, oklch(0.82 0.12 70)); margin-bottom: 10px; }
+  .legal-h1 { margin: 0 0 16px; font-family: var(--head); font-size: clamp(28px, 4vw, 40px); color: #fff; letter-spacing: -.02em; }
+  .legal-lead { margin: 0 0 28px; font-size: 15px; line-height: 1.75; color: rgba(235,242,255,.86); }
+  .legal-sec { margin: 0 0 24px; padding: 20px 22px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid rgba(190,210,255,.14); }
+  .legal-sec h2 { margin: 0 0 10px; font-size: 16.5px; color: #fff; font-weight: 600; }
+  .legal-sec p { margin: 0 0 10px; font-size: 14px; line-height: 1.75; color: rgba(224,234,252,.80); }
+  .legal-sec p:last-child { margin-bottom: 0; }
+  .legal-sec a, .legal-nav a { color: #9ec0ff; text-decoration: underline; text-underline-offset: 3px; }
+  .legal-nav { margin-top: 24px; font-size: 12.5px; color: rgba(215,228,252,.68); }
+  @media (max-width: 720px) { .legal-main { padding: 92px 0 40px; } }
+</style>
