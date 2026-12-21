@@ -2116,7 +2116,7 @@ Evidence 配置和危机演练；同时进入首页、博客列表、搜索数�
 ### 未尽事项与已知问题
 
 - 待 Rick 确认是否直接推送 `feat/creem-compliance`、开 PR 看 Vercel Preview 并合并到 `main` 上线 `ricksi.com`。
-- 上线后还需在 Creem `/dashboard/products` 新建 1 个对应的 Product（`Atlas of Years — Pocket Museum Edition`，一次性买断 `$6.99` 或 `$9.99`），再将 Creem 生成的真实结账链接回填进 `atlas-of-years.astro` 按钮（可选），最后在 `/dashboard/balances/accounts` 点击 `Request re-review`。
+- Creem 后台 `/dashboard/products` 已创建对应 Live 商品 `Atlas of Years — Pocket Museum Edition (Founding Pass)`（`prod_2uH6xkrgZI7nyqOuatn7G`，One-time `$6.99 USD`，Tax Exclusive / Digital goods or service），其真实结账链接 `https://www.creem.io/product/prod_2uH6xkrgZI7nyqOuatn7G` 已回填至 `src/pages/projects/atlas-of-years.astro` 主按钮；待 `ricksi.com` 正式上线后再到 `/dashboard/balances/accounts` 点击 `Request re-review`。
 
 ### 文件级变更清单
 
