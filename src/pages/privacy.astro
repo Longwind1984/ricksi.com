@@ -1,0 +1,94 @@
+---
+import Glass from '../layouts/Glass.astro';
+---
+
+<Glass
+  title="Privacy Policy · 隐私政策 | 司豪杰 Rick Si"
+  description="Privacy Policy for ricksi.com, history.ricksi.com, and Atlas of Years (编年史图) digital products processed via Creem."
+  space
+>
+  <main class="legal-main">
+    <div class="container legal-wrap">
+      <a class="mono legal-crumb" href="/">← 回到首页 / Back to Home</a>
+      <div class="mono legal-kicker">PRIVACY · LAST UPDATED 2026-12-21</div>
+      <h1 class="legal-h1">Privacy Policy · 隐私政策</h1>
+      <p class="legal-lead">
+        This Privacy Policy explains how <strong>司豪杰 Rick Si (编年史图)</strong> handles information when you visit <code>ricksi.com</code> or <code>history.ricksi.com</code>, use our offline iOS app, or purchase digital products through our checkout partner <strong>Creem</strong>.
+      </p>
+
+      <section class="legal-sec">
+        <h2>1. Minimal Data Collection · 最小化数据收集原则</h2>
+        <p>
+          <strong>Browsing &amp; Offline App Use:</strong> You can browse <code>ricksi.com</code> and <code>history.ricksi.com</code> without creating an account. We do not run third-party advertising networks, behavioral ad trackers, or sell user data. Interface preferences (such as dark/light theme or English/Chinese language selection) are stored strictly locally in your browser's <code>localStorage</code> or on-device iOS storage.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>2. Payment &amp; Order Information · 支付与订单信息</h2>
+        <p>
+          All purchases are processed by <strong>Creem</strong> as Merchant of Record. Payment card details, billing addresses, and tax compliance records are collected and secured directly by Creem under Creem's Privacy Policy — we never see or store your credit card or banking credentials.
+        </p>
+        <p>
+          Creem shares only the minimal order metadata necessary for us to fulfill your purchase and provide support: your email address, order ID, purchased product name, and timestamp. We use this email solely to send license/redemption codes, respond to support or refund inquiries, and notify you of essential product delivery updates.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>3. Infrastructure &amp; Third-Party Services · 托管与第三方服务</h2>
+        <p>
+          Static website assets are served via standard CDN/hosting providers (Vercel and Tencent EdgeOne Pages), which may retain standard, short-lived server access logs (such as IP address and request path) for security, DDoS protection, and reliability.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>4. Data Retention &amp; Your Rights · 数据留存与删除权利</h2>
+        <p>
+          Order contact records are retained only as long as needed to support your lifetime license, prevent fraud, or satisfy statutory accounting obligations. You may request access to, correction of, or deletion of your personal contact information at any time by emailing <a href="mailto:rick.si@outlook.com">rick.si@outlook.com</a>. Requests are fulfilled within 7 business days.
+        </p>
+      </section>
+
+      <section class="legal-sec">
+        <h2>5. Contact · 隐私联系</h2>
+        <p>
+          Data Controller: <strong>司豪杰 Rick Si (编年史图)</strong><br />
+          Email: <a href="mailto:rick.si@outlook.com">rick.si@outlook.com</a> · Website: <a href="https://ricksi.com/">https://ricksi.com</a>
+        </p>
+      </section>
+
+      <div class="mono legal-nav">
+        <a href="/terms/">Terms of Service · 服务条款 →</a>
+        <span> · </span>
+        <a href="/projects/atlas-of-years/">Atlas of Years · Pricing</a>
+      </div>
+    </div>
+  </main>
+</Glass>
+
+<style is:global>
+  body.gv-space::before {
+    background:
+      radial-gradient(120% 90% at 50% 8%, rgba(40, 30, 96, 0.30), transparent 55%),
+      radial-gradient(90% 70% at 78% 36%, rgba(20, 64, 140, 0.22), transparent 60%),
+      #000308 !important;
+  }
+  body.gv-space::after {
+    background: linear-gradient(180deg, rgba(0,3,12,0) 0%, rgba(2,6,18,0.30) 55%, rgba(0,2,10,0.55) 100%) !important;
+  }
+</style>
+
+<style>
+  .legal-main { padding: 112px 0 56px; }
+  .legal-wrap { max-width: 780px; }
+  .legal-crumb { display: inline-block; font-size: 12px; color: rgba(224,234,252,.64); margin-bottom: 20px; }
+  .legal-crumb:hover { color: #fff; }
+  .legal-kicker { font-size: 11px; letter-spacing: .14em; color: var(--gold-dim, oklch(0.82 0.12 70)); margin-bottom: 10px; }
+  .legal-h1 { margin: 0 0 16px; font-family: var(--head); font-size: clamp(28px, 4vw, 40px); color: #fff; letter-spacing: -.02em; }
+  .legal-lead { margin: 0 0 28px; font-size: 15px; line-height: 1.75; color: rgba(235,242,255,.86); }
+  .legal-sec { margin: 0 0 24px; padding: 20px 22px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid rgba(190,210,255,.14); }
+  .legal-sec h2 { margin: 0 0 10px; font-size: 16.5px; color: #fff; font-weight: 600; }
+  .legal-sec p { margin: 0 0 10px; font-size: 14px; line-height: 1.75; color: rgba(224,234,252,.80); }
+  .legal-sec p:last-child { margin-bottom: 0; }
+  .legal-sec a, .legal-nav a { color: #9ec0ff; text-decoration: underline; text-underline-offset: 3px; }
+  .legal-nav { margin-top: 24px; font-size: 12.5px; color: rgba(215,228,252,.68); }
+  @media (max-width: 720px) { .legal-main { padding: 92px 0 40px; } }
+</style>

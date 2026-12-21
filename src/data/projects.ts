@@ -20,6 +20,16 @@ const I = (paths: string) =>
 
 export const PROJECTS: Project[] = [
   {
+    title: '编年史图 · Atlas of Years（定价与离线典藏版）',
+    desc: '七千年中国通史时间轴、3D 地形舆图与人物关系交互图鉴（中英双语）。网页版免费浏览，Pocket Museum 离线 iOS 典藏与 4K 无水印导出一次性买断（$6.99 早鸟 / $9.99，无订阅）。',
+    tags: ['历史舆图', '3D 沙盘', '一次性买断 $6.99/$9.99'],
+    icon: I('<circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'),
+    img: '/assets/instruments/history-rich.svg',
+    alt: '编年史图 Atlas of Years：7000 年历史时空图鉴与 Pocket Museum 离线典藏版',
+    href: '/projects/atlas-of-years/',
+    featured: true,
+  },
+  {
     title: 'Slash Goal · 谁来认定「干完了」',
     desc: '逆向 Codex 的 /goal，在 Trae 和 Claude Code 上各复刻一遍。核心难点是 agent 会给自己打绿灯，所以我给它配了个独立冷上下文的审计器，从 spec 重推需求、比对真实文件树才放行。',
     tags: ['Agent 编排', '独立审计', '对抗评测'],

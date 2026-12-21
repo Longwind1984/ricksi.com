@@ -2092,3 +2092,33 @@ Evidence 配置和危机演练；同时进入首页、博客列表、搜索数�
 
 - 新增：`scripts/lib/token-monitor.mjs`、`scripts/lib/antigravity-logs.mjs`、`scripts/lib/bailian-usage.mjs`、`scripts/lib/fleet-usage.mjs`、`src/lib/usage-chart.mjs`、`test/usage-v7.test.mjs`。
 - 修改：`scripts/config.mjs`、`scripts/lib/codex-logs.mjs`、`scripts/lib/claude-logs.mjs`、`scripts/lib/activity-policy.mjs`、`scripts/collect-usage.mjs`、`scripts/collect-activity.mjs`、`src/pages/index.astro`、`src/components/WorkbenchBoard.astro`、`src/styles/glass.css`、`docs/token-estimation.md`、`README.md`、`WORKLOG.md`、`data/usage.json`、`data/activity.json`。
+
+
+## 2026-12-21 · Creem 商户合规最小化改动：明确编年史图定价页与条款/隐私入口（不改 Galaxy View 开源定位）
+
+### 做了什么
+
+针对 Creem 审核返回的 4 条 `Changes Requested`（未明示付费商品与交付物、未公开定价、页脚缺 Terms of Service、页脚缺 Privacy Policy），在独立 worktree `feat/creem-compliance`（基于 `origin/main` `fe4b1c3`）做了最小化合规补齐：
+- 新增中英双语产品与定价页 `src/pages/projects/atlas-of-years.astro`（`/projects/atlas-of-years/`）：明确与 Creem Business Name「编年史图」一致的付费数字商品 **Atlas of Years · Pocket Museum Edition**（一次性买断 `$6.99` 早鸟 / `$9.99` 原价，零订阅；免费 Web 预览 `$0` 对照；列明 171 MB 离线 iOS 兑换授权、35 处 3D 沙盘、16 幅公版古图、4K 无水印导出、Creem MoR 结算、14 天无条件退款与客服邮箱 `rick.si@outlook.com`），并声明站内 `Galaxy View` 等开源项目免费开源、非付费商品。
+- 新增中英双语法律页 `src/pages/terms.astro`（`/terms/`）与 `src/pages/privacy.astro`（`/privacy/`），覆盖 Creem MoR 结算、数字交付、14 天退款、授权边界、最小数据采集与删除权。
+- 在全站共享页脚 `src/layouts/Glass.astro`（`#contact`）增加一行低调清晰的 `Atlas of Years · Pricing · Terms of Service · Privacy Policy` 入口；在 `src/data/projects.ts` 新增「编年史图 · Atlas of Years」主卡片、`src/data/instruments.ts` 补一条双语定价提示；在 `src/pages/projects/galaxy-view.astro` 底部补一句诚实说明（免费 MIT 开源，不设付费墙，付费软件指向 `/projects/atlas-of-years/`）。
+
+### 关键决策与被否决的备选
+
+- **不把 Galaxy View 包装成 Creem 主售「自愿捐赠」商品**：核查 Creem Prohibited Products 规则确认其明令禁止无对应产品或价格高于产品价值的纯捐赠（Donations / charity），仅允许挂靠真实数字产品的 Pay What You Want（PWYW），且 Creem 复审后台无申诉文本框。因此保持 Galaxy View 100% 免费开源（MIT），改以已有清晰商业交付物且匹配店铺名「编年史图」的 `Atlas of Years` 过审，过审后如需给 Galaxy View 加可选 PWYW 支持包再另建商品。
+- **独立分支隔离开发、严守发布门禁**：不碰主开发树 `feat/liquid-night-bg` 与 `rick-homepage-sync`，改动提交在 `feat/creem-compliance`，待 Rick 明确确认后再推 PR / 合并 `main` 上线。
+
+### 当前状态：现在能跑什么、怎么跑
+
+- 分支：`feat/creem-compliance`（worktree `/Users/rick/Claude_Code/Rick's Personal/rick-homepage/.worktrees/creem-compliance`），已完成本地提交，尚未推送远端或合并 `main`。
+- 校验全部通过：`npm run verify:privacy`（全部不变量通过）、`npm run build` / `VERCEL=1 npm run build` 零报错；Playwright 桌面（1440×900）与移动（390×844）全 6 路由 12 视口实拍 `overflow=false`、`pageErrors=0`、`local404=0`，并补齐 `body.gv-space` 深空暗底解决白字在云海亮区对比度偏低问题。
+
+### 未尽事项与已知问题
+
+- 待 Rick 确认是否直接推送 `feat/creem-compliance`、开 PR 看 Vercel Preview 并合并到 `main` 上线 `ricksi.com`。
+- Creem 后台 `/dashboard/products` 已创建对应 Live 商品 `Atlas of Years — Pocket Museum Edition (Founding Pass)`（`prod_2uH6xkrgZI7nyqOuatn7G`，One-time `$6.99 USD`，Tax Exclusive / Digital goods or service），其真实结账链接 `https://www.creem.io/product/prod_2uH6xkrgZI7nyqOuatn7G` 已回填至 `src/pages/projects/atlas-of-years.astro` 主按钮；待 `ricksi.com` 正式上线后再到 `/dashboard/balances/accounts` 点击 `Request re-review`。
+
+### 文件级变更清单
+
+- 新增：`src/pages/projects/atlas-of-years.astro`、`src/pages/terms.astro`、`src/pages/privacy.astro`。
+- 修改：`src/layouts/Glass.astro`、`src/styles/glass.css`、`src/data/projects.ts`、`src/data/instruments.ts`、`src/pages/projects/galaxy-view.astro`、`WORKLOG.md`。
