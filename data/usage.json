@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T13:30:13.081Z",
- "today_key": "2026-12-25",
- "today": 49219182,
- "today_out": 325365,
- "today_cache_share": 95,
- "week": "4.0B",
- "cumulative": "31.0B",
- "cumulative_antigravity": "11.9B",
+ "generated_at": "2026-12-26T13:30:11.795Z",
+ "today_key": "2026-12-26",
+ "today": 3211687532,
+ "today_out": 10713226,
+ "today_cache_share": 98,
+ "week": "6.2B",
+ "cumulative": "34.6B",
+ "cumulative_antigravity": "13.1B",
  "cumulative_code": "5.5B",
- "cumulative_codex": "11.0B",
+ "cumulative_codex": "13.4B",
  "cumulative_bailian": "83.3M",
  "cumulative_remote": "1.6B",
  "cumulative_zcode": "145.7M",
@@ -18,24 +18,24 @@
  "cumulative_web": "117.6M",
  "models": [
   [
+   "Codex",
+   40
+  ],
+  [
    "Gemini",
    38
   ],
   [
-   "Codex",
-   36
-  ],
-  [
    "Opus",
-   15
+   14
   ],
   [
    "Fable",
-   6
+   5
   ],
   [
    "Kimi",
-   2
+   1
   ],
   [
    "GLM",
@@ -47,10 +47,6 @@
   ]
  ],
  "days7": [
-  {
-   "d": "周六",
-   "v": 1353.04
-  },
   {
    "d": "周日",
    "v": 811.84
@@ -72,8 +68,12 @@
    "v": 67.53
   },
   {
+   "d": "周五",
+   "v": 442.07
+  },
+  {
    "d": "今天",
-   "v": 49.22
+   "v": 3211.69
   }
  ],
  "series": {
@@ -1241,9 +1241,9 @@
  "sources": {
   "antigravity": {
    "label": "Antigravity",
-   "tokens": 11889795743,
-   "compact": "11.9B",
-   "days": 35,
+   "tokens": 13131064951,
+   "compact": "13.1B",
+   "days": 36,
    "series": {
     "2026-11-14": {
      "total": 11627745,
@@ -1667,24 +1667,38 @@
      }
     },
     "2026-12-25": {
-     "total": 21058815,
-     "in": 1318363,
-     "out": 204466,
-     "cr": 19535986,
-     "rz": 140908,
+     "total": 166102282,
+     "in": 6156345,
+     "out": 1354063,
+     "cr": 158591874,
+     "rz": 511478,
      "models": {
-      "gemini-4-neon": 1732630,
+      "gemini-4-neon": 146776097,
       "gemini-4-hydrogen-tiered-high": 6626653,
       "gemini-4-carbon": 12699532
+     }
+    },
+    "2026-12-26": {
+     "total": 1096225741,
+     "in": 43219879,
+     "out": 8003455,
+     "cr": 1045002407,
+     "rz": 3173220,
+     "models": {
+      "gemini-4-neon": 1068884158,
+      "gemini-4-hydrogen-tiered-high": 9376264,
+      "gemini-4-carbon": 14255945,
+      "gemini-helium-tiered-xhigh": 3178886,
+      "gemini-4-helium": 530488
      }
     }
    }
   },
   "codex": {
    "label": "Codex",
-   "tokens": 11022598794,
-   "compact": "11.0B",
-   "days": 71,
+   "tokens": 13385863019,
+   "compact": "13.4B",
+   "days": 72,
    "series": {
     "2026-06-05": {
      "total": 2739497,
@@ -2446,14 +2460,25 @@
      }
     },
     "2026-12-25": {
-     "total": 28160367,
-     "in": 924715,
-     "out": 120899,
-     "cr": 27114753,
-     "rz": 12904,
+     "total": 275962801,
+     "in": 3159118,
+     "out": 581062,
+     "cr": 272222621,
+     "rz": 79806,
      "models": {
-      "gpt-6.3-astra": 26736291,
+      "gpt-6.3-astra": 274538725,
       "codex-auto-review": 1424076
+     }
+    },
+    "2026-12-26": {
+     "total": 2115461791,
+     "in": 13951282,
+     "out": 2709771,
+     "cr": 2098800738,
+     "rz": 819873,
+     "models": {
+      "gpt-6.3-astra": 2114144744,
+      "codex-auto-review": 1317047
      }
     }
    }
@@ -4797,8 +4822,8 @@
   "estimated_days": 1,
   "estimated_share": "1%",
   "harness_split": {
-   "antigravity": "11.9B",
-   "codex": "11.0B",
+   "antigravity": "13.1B",
+   "codex": "13.4B",
    "claude_code": "5.5B",
    "remote_fleet": "1.6B",
    "bailian_api": "83.3M",

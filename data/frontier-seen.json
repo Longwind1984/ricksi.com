@@ -1,9 +1,4 @@
 {
- "7f7b93d4b1634f7d": {
-  "firstSeen": "2026-06-28",
-  "attempts": 0,
-  "status": "excluded"
- },
  "5b79476b114204df": {
   "firstSeen": "2026-06-29",
   "attempts": 0,
@@ -4203,5 +4198,20 @@
   "firstSeen": "2026-12-25",
   "attempts": 0,
   "status": "published"
+ },
+ "dd8a7e0f914109ec": {
+  "firstSeen": "2026-12-26",
+  "attempts": 0,
+  "status": "published"
+ },
+ "e0030dd62824cdaa": {
+  "firstSeen": "2026-12-26",
+  "attempts": 0,
+  "status": "published"
+ },
+ "e1d75e375dd75427": {
+  "firstSeen": "2026-12-26",
+  "attempts": 0,
+  "status": "excluded"
  }
 }

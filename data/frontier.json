@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:33:37.292Z",
+ "generated_at": "2026-12-26T13:32:00.034Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -470,13 +470,13 @@
   }
  ],
  "stats": {
-  "totalEntries": 239,
-  "totalAllTime": 1137,
+  "totalEntries": 241,
+  "totalAllTime": 1139,
   "lastRun": {
-   "at": "2026-12-25T13:33:37.296Z",
-   "fetched": 14,
-   "processed": 6,
-   "added": 6,
+   "at": "2026-12-26T13:32:00.034Z",
+   "fetched": 10,
+   "processed": 3,
+   "added": 2,
    "llmFailed": 0,
    "rateLimited": false,
    "skippedSources": [
@@ -493,6 +493,63 @@
   }
  },
  "entries": [
+  {
+   "id": "dd8a7e0f914109ec",
+   "date": "2026-12-26",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "Sholto Douglas称Opus 5.6规则过度遵从拖累效率",
+   "titleOriginal": "Quoting Sholto Douglas, Anthropic",
+   "verdict": "这是一则来自Anthropic内部的模型可用性反馈，但尚不足以证明普遍性能问题。",
+   "summaryZh": "Simon Willison发布短文，引用Anthropic的Sholto Douglas对“5.6”的评价。Douglas称其为目前最聪明的模型，但也对规则、法律和护栏过度敏感；他认为这种倾向是阻碍内部生产力的最大因素，团队虽在推进改进但尚未解决。他建议使用者定期清理模型自行形成的规则，并要求模型检查是否正对随口提及的限制过度遵从。该回应源于Fang Wu称Opus 5.6曾从其突变SFT数据中静默移除完整蛋白质序列的抱怨。",
+   "tags": [
+    "Anthropic",
+    "LLM",
+    "安全风险"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+   "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n&mdash; Sholto Douglas, Anthropic , in ",
+   "apparent": 2,
+   "absolute": 2,
+   "importance": 2,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "公开引述揭示了模型护栏与实际工作流之间的具体摩擦，但仅为个体内部反馈，未提供系统性证据。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "e0030dd62824cdaa",
+   "date": "2026-12-25",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "Simon Willison 用 Claude 制作圣诞鹈鹕乐队动画",
+   "titleOriginal": "Pelican brass band Christmas carols",
+   "verdict": "一则轻量创作展示，未提供可评估的模型能力或产品细节。",
+   "summaryZh": "Simon Willison 发布了一则圣诞节博客短帖，称自己让 Claude（Opus 5.6）创作了一段动画场景：鹈鹕铜管乐队向港海豹观众演奏经典圣诞颂歌，场景后方礼物盒中藏有一只“主唱”鹈鹕。材料未说明提示词、制作流程、生成时长、输出质量或模型能力边界。",
+   "tags": [
+    "图像生成",
+    "Anthropic"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+   "excerpt": "Simon Willison’s Weblog\nNewsletter\nSponsored by: Langfuse &mdash; Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud\n25th December 2026\nFor Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\nDon't miss the diva pelican hidden in the gift box at the back of the sce",
+   "apparent": 2,
+   "absolute": 1,
+   "importance": 1,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "公开可读的个人创作展示有少量趣味传播性，但缺少可复用的方法、评测或能力证据。",
+   "insufficientContext": true,
+   "addedAt": "2026-12-26"
+  },
   {
    "id": "ed83923066fc78e7",
    "date": "2026-12-25",
