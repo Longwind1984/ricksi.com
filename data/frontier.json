@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:32:00.034Z",
+ "generated_at": "2026-12-27T13:31:53.604Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -470,13 +470,13 @@
   }
  ],
  "stats": {
-  "totalEntries": 241,
-  "totalAllTime": 1139,
+  "totalEntries": 244,
+  "totalAllTime": 1142,
   "lastRun": {
-   "at": "2026-12-26T13:32:00.034Z",
-   "fetched": 10,
+   "at": "2026-12-27T13:31:53.605Z",
+   "fetched": 7,
    "processed": 3,
-   "added": 2,
+   "added": 3,
    "llmFailed": 0,
    "rateLimited": false,
    "skippedSources": [
@@ -493,6 +493,93 @@
   }
  },
  "entries": [
+  {
+   "id": "71aef398ebb3046e",
+   "date": "2026-12-27",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "Simon Willison推荐静态站托管Git仓库",
+   "titleOriginal": "Publishing Git repos with a static site generator",
+   "verdict": "展示利用Git dumb protocol以静态文件只读发布仓库的轻量开发工具思路。",
+   "summaryZh": "Simon Willison于2026年12月27日发布一则链接博客，推荐Alex Chan的实践：将公开项目从GitHub迁移到自有静态托管。其核心是利用Git的“dumb protocol”，通过HTTP静态文件提供仓库的只读副本。该条目未披露实现细节、性能数据或AI直接应用。",
+   "tags": [
+    "开发工具"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+   "excerpt": "Simon Willison’s Weblog\nNewsletter\nSponsored by: Langfuse &mdash; Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud\n27th December 2026 - Link Blog\nPublishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports servi",
+   "apparent": 2,
+   "absolute": 2,
+   "importance": 2,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "这是面向开源项目发布的轻量工程实践，具备实用价值，但材料未显示其带来AI能力或行业范式变化。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-27"
+  },
+  {
+   "id": "865e9b7a17067edd",
+   "date": "2026-12-27",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "Simon Willison转引对Agentic工程的年终反思",
+   "titleOriginal": "Endings and Beginnings",
+   "verdict": "强调开发者社群应参与塑造AI工程转型，而非退出讨论。",
+   "summaryZh": "Simon Willison在年末文章中推荐Armin Ronacher关于agentic engineering现状与下一步的回顾，并认同其核心担忧：那些选择退出这一技术转型的人，恰恰拥有帮助社群走向正确方向所需的经验与声音。文中转引观点认为，Python、Rust、JavaScript等技术社群都会受到影响；开放源码与自由软件曾争取到开放许可的软件生态，但如今LLM以公开信息训练、先行公司却可能关闭入口，形成截然不同的环境。文章承认其中存在道德挑战及劳动重构风险，主张更多人参与公共讨论。",
+   "tags": [
+    "LLM Agent",
+    "AI辅助编程",
+    "AI治理",
+    "开源模型",
+    "人机协作"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+   "excerpt": "Endings and Beginnings\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the",
+   "apparent": 2,
+   "absolute": 2,
+   "importance": 2,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "这是一篇对Agentic工程及开放生态风险的立场性转引与评论，提出值得参与的议题，但未给出新的技术结果或行动。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-27"
+  },
+  {
+   "id": "577c5aa62caf9f5a",
+   "date": "2026-12-27",
+   "person": "simon-willison",
+   "topicSource": null,
+   "sourceName": "simonwillison.net",
+   "sourceType": "rss",
+   "contentType": "statement",
+   "titleZh": "Simon Willison：coding agent降低技术债容忍度",
+   "titleOriginal": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "verdict": "他指出 coding agent 让重构与补齐测试、文档的成本显著下降。",
+   "summaryZh": "Simon Willison 在 Hacker News 对 Colin Percival 访谈的评论中，结合自己更频繁使用 coding agent 的体验称，自己对技术债的容忍度明显降低。过去，承担技术债是在短期开发速度与后续偿还成本之间的取舍；如今，可以让 agent 将方法重构为新类，并同步更新测试、文档及所有调用点。这类工作可作为并行任务运行，数分钟后由开发者审核结果。他的核心判断是：coding agent 改变了处理既有代码问题的执行成本与工作节奏。",
+   "tags": [
+    "coding agent",
+    "AI辅助编程",
+    "人机协作"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+   "excerpt": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\nNow, telling an agent to \"restructure that method into a new class, then update the ",
+   "apparent": 2,
+   "absolute": 2,
+   "importance": 2,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "这是基于个人使用体验的开发流程观点，提供了对 coding agent 改变技术债取舍的轻量观察。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-27"
+  },
   {
    "id": "dd8a7e0f914109ec",
    "date": "2026-12-26",
