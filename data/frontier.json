@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:31:53.604Z",
+ "generated_at": "2026-12-28T13:31:08.059Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -470,13 +470,13 @@
   }
  ],
  "stats": {
-  "totalEntries": 244,
-  "totalAllTime": 1142,
+  "totalEntries": 245,
+  "totalAllTime": 1143,
   "lastRun": {
-   "at": "2026-12-27T13:31:53.605Z",
-   "fetched": 7,
-   "processed": 3,
-   "added": 3,
+   "at": "2026-12-28T13:31:08.059Z",
+   "fetched": 6,
+   "processed": 1,
+   "added": 1,
    "llmFailed": 0,
    "rateLimited": false,
    "skippedSources": [
@@ -493,6 +493,35 @@
   }
  },
  "entries": [
+  {
+   "id": "0f1ee0be9447fd03",
+   "date": "2026-12-27",
+   "person": null,
+   "topicSource": "deepmind",
+   "sourceName": "deepmind.google",
+   "sourceType": "rss",
+   "contentType": "authored",
+   "titleZh": "DeepMind 为 Gemini 部署密码分析防护",
+   "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
+   "verdict": "将禁止 Gemini 削弱通用密码学安全，并已开始在最新模型上线专用防护。",
+   "summaryZh": "DeepMind 宣布更新其 Generative AI Prohibited Use Policy，明确禁止使用 Gemini 降低广泛使用的密码学方案安全性。该机构称，已在最新 Gemini 模型 Carbon 和 Neon 开始部署防护措施，旨在阻止模型被用于破解通用密码方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类别间差距。\n\n材料同时称，防护应只影响少量特定请求：防御方仍可使用 Gemini 迁移至后量子加密、使用密码库加固软件、进行安全审查和防御性安全运营；学术与教材层面的密码学、密码分析学习及数学证明协助也将继续支持。DeepMind 承认双用途防护可能产生误拒，称将持续降低误报。",
+   "tags": [
+    "Google DeepMind",
+    "安全风险",
+    "AI治理"
+   ],
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "excerpt": "Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applicatio",
+   "apparent": 2,
+   "absolute": 3,
+   "importance": 3,
+   "gravity": false,
+   "periodic": false,
+   "singularity": false,
+   "rationale": "这是已开始部署的模型使用限制与安全防护，但材料未提供具体实现或效果评测证据。",
+   "insufficientContext": false,
+   "addedAt": "2026-12-28"
+  },
   {
    "id": "71aef398ebb3046e",
    "date": "2026-12-27",
