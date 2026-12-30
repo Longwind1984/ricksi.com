@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:31:42.436Z",
+ "generated_at": "2026-12-30T13:32:57.162Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -473,11 +473,11 @@
   "totalEntries": 245,
   "totalAllTime": 1143,
   "lastRun": {
-   "at": "2026-12-29T13:31:42.437Z",
-   "fetched": 9,
-   "processed": 5,
+   "at": "2026-12-30T13:32:57.162Z",
+   "fetched": 11,
+   "processed": 10,
    "added": 0,
-   "llmFailed": 5,
+   "llmFailed": 10,
    "rateLimited": false,
    "skippedSources": [
     "x:karpathy@karpathy",
