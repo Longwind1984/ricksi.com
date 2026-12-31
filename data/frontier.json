@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:32:57.162Z",
+ "generated_at": "2026-12-31T13:32:25.409Z",
  "rollingDays": 90,
  "domains": {
   "lab": "前沿实验室",
@@ -473,8 +473,8 @@
   "totalEntries": 245,
   "totalAllTime": 1143,
   "lastRun": {
-   "at": "2026-12-30T13:32:57.162Z",
-   "fetched": 11,
+   "at": "2026-12-31T13:32:25.409Z",
+   "fetched": 10,
    "processed": 10,
    "added": 0,
    "llmFailed": 10,
