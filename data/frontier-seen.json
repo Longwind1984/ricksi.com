@@ -4076,12 +4076,12 @@
  },
  "4a05a257f6c32092": {
   "firstSeen": "2026-12-30",
-  "attempts": 2,
+  "attempts": 3,
   "status": "llm-failed"
  },
  "fc18f52bc97fb6ff": {
   "firstSeen": "2026-12-30",
-  "attempts": 2,
+  "attempts": 3,
   "status": "llm-failed"
  },
  "b040620bf0b0a4a6": {
@@ -4091,7 +4091,7 @@
  },
  "8f206ced244bf67a": {
   "firstSeen": "2026-12-30",
-  "attempts": 2,
+  "attempts": 3,
   "status": "llm-failed"
  },
  "6dcb883e8d2b7d81": {
@@ -4126,7 +4126,7 @@
  },
  "04c5358995e16f73": {
   "firstSeen": "2026-12-31",
-  "attempts": 1,
+  "attempts": 2,
   "status": "llm-failed"
  },
  "1d398aac1a72b09c": {
@@ -4146,6 +4146,41 @@
  },
  "b0ea73ab94906cb3": {
   "firstSeen": "2026-12-31",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "b04f47f010f01832": {
+  "firstSeen": "2027-01-01",
+  "attempts": 0,
+  "status": "excluded"
+ },
+ "d0f2d87e00edbc54": {
+  "firstSeen": "2027-01-01",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "34469059a7d0684c": {
+  "firstSeen": "2027-01-01",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "8b75178096b7165c": {
+  "firstSeen": "2027-01-01",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "f8a3bf4fcd8581b0": {
+  "firstSeen": "2027-01-01",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "1fd31404d3eb085f": {
+  "firstSeen": "2027-01-01",
+  "attempts": 1,
+  "status": "llm-failed"
+ },
+ "907059f281dba9a4": {
+  "firstSeen": "2027-01-01",
   "attempts": 1,
   "status": "llm-failed"
  }

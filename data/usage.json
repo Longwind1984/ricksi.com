@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T13:30:11.815Z",
- "today_key": "2026-12-31",
- "today": 1502353401,
- "today_out": 10465711,
- "today_cache_share": 96,
- "week": "12.3B",
- "cumulative": "43.2B",
- "cumulative_antigravity": "19.2B",
+ "generated_at": "2027-01-01T13:30:12.065Z",
+ "today_key": "2027-01-01",
+ "today": 3064166840,
+ "today_out": 43236950,
+ "today_cache_share": 93,
+ "week": "15.1B",
+ "cumulative": "46.5B",
+ "cumulative_antigravity": "22.5B",
  "cumulative_code": "5.5B",
  "cumulative_codex": "15.9B",
  "cumulative_bailian": "84.9M",
@@ -19,15 +19,15 @@
  "models": [
   [
    "Gemini",
-   44
+   48
   ],
   [
    "Codex",
-   38
+   35
   ],
   [
    "Opus",
-   11
+   10
   ],
   [
    "Fable",
@@ -47,10 +47,6 @@
   ]
  ],
  "days7": [
-  {
-   "d": "周五",
-   "v": 442.07
-  },
   {
    "d": "周六",
    "v": 3617.71
@@ -72,8 +68,12 @@
    "v": 1316.8
   },
   {
+   "d": "周四",
+   "v": 1701.74
+  },
+  {
    "d": "今天",
-   "v": 1502.35
+   "v": 3064.17
   }
  ],
  "series": {
@@ -1241,9 +1241,9 @@
  "sources": {
   "antigravity": {
    "label": "Antigravity",
-   "tokens": 19215378208,
-   "compact": "19.2B",
-   "days": 41,
+   "tokens": 22478927350,
+   "compact": "22.5B",
+   "days": 42,
    "series": {
     "2026-11-14": {
      "total": 11627745,
@@ -1745,16 +1745,31 @@
      }
     },
     "2026-12-31": {
-     "total": 1494919868,
-     "in": 43138867,
-     "out": 10425074,
-     "cr": 1441355927,
-     "rz": 6316400,
+     "total": 1694302170,
+     "in": 52637572,
+     "out": 12129018,
+     "cr": 1629535580,
+     "rz": 6972688,
      "models": {
-      "gemini-4-neon": 1279876982,
-      "gemini-helium-tiered-xhigh": 205928938,
-      "gemini-4-hydrogen-tiered-high": 409502,
-      "gemini-4-carbon": 8704446
+      "gemini-4-neon": 1421587890,
+      "gemini-helium-tiered-xhigh": 253827225,
+      "gemini-4-hydrogen-tiered-high": 9652129,
+      "gemini-4-carbon": 8704446,
+      "gemini-4-helium": 530480
+     }
+    },
+    "2027-01-01": {
+     "total": 3064166840,
+     "in": 176920025,
+     "out": 43236950,
+     "cr": 2844009865,
+     "rz": 14252842,
+     "models": {
+      "gemini-4-hydrogen-tiered-high": 41981264,
+      "gemini-4-neon": 2027750697,
+      "gemini-4-helium": 718938156,
+      "gemini-4-carbon": 16327957,
+      "gemini-helium-tiered-xhigh": 259168766
      }
     }
    }
@@ -4953,7 +4968,7 @@
   "estimated_days": 1,
   "estimated_share": "1%",
   "harness_split": {
-   "antigravity": "19.2B",
+   "antigravity": "22.5B",
    "codex": "15.9B",
    "claude_code": "5.5B",
    "remote_fleet": "1.6B",
