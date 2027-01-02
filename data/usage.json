@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T13:30:12.065Z",
- "today_key": "2027-01-01",
- "today": 3064166840,
- "today_out": 43236950,
- "today_cache_share": 93,
- "week": "15.1B",
+ "generated_at": "2027-01-02T13:30:12.683Z",
+ "today_key": "2027-01-02",
+ "today": 0,
+ "today_out": 0,
+ "today_cache_share": 0,
+ "week": "11.5B",
  "cumulative": "46.5B",
  "cumulative_antigravity": "22.5B",
  "cumulative_code": "5.5B",
@@ -48,10 +48,6 @@
  ],
  "days7": [
   {
-   "d": "周六",
-   "v": 3617.71
-  },
-  {
    "d": "周日",
    "v": 2408.45
   },
@@ -72,8 +68,12 @@
    "v": 1701.74
   },
   {
-   "d": "今天",
+   "d": "周五",
    "v": 3064.17
+  },
+  {
+   "d": "今天",
+   "v": 0
   }
  ],
  "series": {
